@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoService</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Location</a></li>
+                    <li><a href="#">Photos</a></li>
+                    <li><a href="#">Posts</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Reviews</a></li>
+                </ul>
+            </nav>
+            <div>
+                <p>
+                    Licensed Service
+                </p>
+                <h1>
+                    Car Repair
+                </h1>
+                <button>
+                    Call on WhatsApp
+                </button>
+            </div>
+        </header>
+        <div id="About">
+            <h2>
+                About us
+            </h2>
+            <div class="Cards">
+                <div class="Text">
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur
+                        adipisicing elit. Minima libero ut beatae
+                        earum quos, temporibus dolorem maiores
+                        illum ipsa similique quam, praesentium
+                        quia laboriosam hic repudiandae consectetur
+                        nobis aliquam soluta!
+                    </p>
+                </div>
+                <div class="Img">
+                    <img src="img/chad-kirchoff-xe-e69j6-Ds-unsplash.jpg" alt="">
+                </div>
+            </div>
+        </div>
+        <div id="Contacts">
+            <p>
+            Call to Ask an Expert Mechanic or Request a Callback!
+        </p>
+        <hr>
+        <p><img src="img/free-icon-phone-call-11908098.png" alt="">(708) 717-7089</p>
+        <hr>
+        <p><img src="img/free-icon-phone-18928763.png" alt="">Request a call back</p>
+        <hr>
+        <p><img src="img/free-directions-icon-svg-download-png-1512759.webp" alt="">Directions</p>
+        <hr>
+        <p><img src="img/istockphoto-1268251223-612x612.jpg" alt="">Closed</p>
+        <hr>
+        </div>
+        <div id="Location">
+            <h2>
+                <img src="img/9EB35E00-FA34-4D0F-BE1C-93E8525DD52C.png" alt="">Location
+            </h2>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d1586.5528228530573!2d-88.0905109120131!3d41.69111574794755!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2sus!4v1762100447301!5m2!1sen!2sus" 
+            width="800" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <hr>
+        <div id="Galery">
+            <h2>
+                <img src="img/free-icon-photo-7838370.png" alt="" class="Galery">Photos
+            </h2>
+        <div class="cars">
+            <div><img src="img/1-283.jpg" alt=""></div>
+            <div><img src="img/2-283.jpg" alt=""></div>
+            <div><img src="img/3-283.jpg" alt=""></div>
+            <div><img src="img/4-283.jpg" alt=""></div>
+            <div><img src="img/5-283.jpg" alt=""></div>
+            <div><img src="img/6-283.jpg" alt=""></div>
+            <div><img src="img/7-283.jpg" alt=""></div>
+            <div><img src="img/8-283.jpg" alt=""></div>
+            <div><img src="img/9-283.jpg" alt=""></div>
+        </div>
+    </div>
+    <hr>
+    <div id="CallBack">
+        <h2>
+        <img src="img/free-icon-call-9419382.png" alt="" class="Galery">CallBack
+        </h2>
+        <form>
+            <fieldset>
+                <legend>
+                    Need Service? Request a Callback!
+                </legend>
+                <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your Name" required maxlength="30" autocomplete="name" style="background-image: url('img/free-icon-user-9691469.png'); background-size: 15px; background-repeat: no-repeat;">
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" name="phone" placeholder="708 717 7089" inputmode="tel" required maxlength="32" autocomplete="tel" style="background-image: url('img/free-icon-call-9419382.png'); background-size: 15px; background-repeat: no-repeat;">
+            <label for="car_make">Your Vehicle</label>
+            <input type="text" id="car_make" name="car_make" placeholder="e.g., 2015 Toyota Prius" required maxlength="100" autocomplete="off" style="background-image: url('img/free-icon-check-18307363.png'); background-size: 15px; background-repeat: no-repeat;">
+            <label for="description">What can we help you with?</label>
+            <textarea id="description" name="description" placeholder='e.g., "Need hybrid battery replacement", "Hybrid system warning light is on"' rows="4" required maxlength="1200" oninput="this.style.height='auto'; this.style.height=this.scrollHeight+'px'">
+                        </textarea>
+          </fieldset>
+          <div style="position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden;">
+            <label for="company">Company</label>
+            <input type="text" id="company" name="company" autocomplete="off" tabindex="-1">
+          </div>
+          <input type="hidden" name="csrf" value="f06249700f3bcb3dddb98f23f9e95b75dc7c6d30977ff77f5fda888ba9acc54e">
+          <input type="hidden" name="form_ts" value="1765123706">
+          <input type="hidden" name="return_to" value="/#callback">
+                    <input type="hidden" name="utm_term" value="">
+          <input type="hidden" name="device" value="">
+          <div style="display: flex; flex-direction: column;"><button type="submit">Submit</button></div>
+          <div class="form-msg" aria-live="polite"></div>
+            </fieldset>
+        </form>
+    </div>
+    </div>
+    <footer>
+        <P>
+            We make this website for educational purposes, not advertising.
+        </P>
+    </footer>
+</body>
+</html>

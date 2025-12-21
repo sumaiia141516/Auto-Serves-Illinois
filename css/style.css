@@ -1,0 +1,208 @@
+.wrapper{
+    width: 1200px;
+    margin: 0 auto;
+
+}
+nav ul{
+    display: flex;
+    justify-content: space-around;
+    
+}
+nav li{
+    list-style-type: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+nav li:hover{
+    text-decoration: underline;
+}
+nav a{
+    text-decoration: none;
+    color: grey;
+}
+nav{
+    width: 100%;
+    height: 80px;
+    background-color: rgb(58, 29, 165);
+    padding-top: 10px;
+    box-sizing: border-box;
+}
+header{
+width: 100%;
+height: 500px;
+background-image: url(../img/campbell-3ZUsNJhi_Ik-unsplash.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+}
+header div{
+width: 50%;
+height: 50%;
+background-color: rgba(5, 2, 39, 0.7);
+text-align: center;
+margin: 50px auto;
+padding-top: 30px;
+box-sizing: border-box;
+border-radius: 20px;
+color: azure;
+}
+header button{
+padding: 20px;
+background-color: rgb(76, 236, 76);
+border-radius: 20px;
+color: white;
+font-weight: bold;
+}
+header button:hover{
+cursor: pointer;
+box-shadow: 0 0 10px rgb(255, 255, 255,0.5);
+}
+h1{
+    font-size: 45px;
+}
+img{
+    width: 100%;
+    height: auto;
+}
+.Cards{
+display: flex;
+justify-content: space-around;
+align-items: center;
+gap: 35px;
+}
+.Text{
+font-size: 30px;
+flex-basis: 50%;
+}
+.Img{
+flex-basis: 50%;
+}
+h2{
+text-align: center;
+color: rgba(58, 29, 165);
+font-size: 35px;
+margin-top: 100px;
+}
+#Contacts img{
+width: 24px;
+height: 24px;
+margin-right: 10px;
+}
+#Contacts{
+margin: 100px 0;
+font-size: 24px;
+}
+hr{
+border: 1px solid rgba(63, 62, 70, 0.5);
+}
+#Location img{
+width: 24px;
+height: 24px;
+}
+#Location h2{
+text-align: left;
+}
+.cars img{
+    width: 100%;
+    height: auto;
+}
+.cars
+{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-gap: 10px;
+    margin-top: 50px;
+}
+.Galery{
+width: 24px;
+height: 24px;
+}
+#Galery h2{
+    text-align: left;
+}
+#CallBack h2{
+text-align: left;
+}
+fieldset {
+    display: block;
+    min-inline-size: min-content;
+    margin-inline: 2px;
+    border-width: 2px;
+    border-style: groove;
+    border-color: threedface;
+    border-image: initial;
+    padding-block: 0.35em 0.625em;
+    padding-inline: 0.75em;
+}
+form {
+    display: block;
+    box-shadow: 0 1px 4px 0 rgb(0 0 0 / .2);
+    padding: 20px 17px 5px
+}
+legend {
+    font-size: 1.17em;
+    font-weight: 500;
+    color: rgb(0 0 0 / .87)
+}
+#CallBack p {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 16px;
+    color: #555
+}
+label {
+    display: block;
+    font-size: 12px;
+    line-height: 16px;
+    padding-left: 10px;
+    white-space: normal
+}
+input {
+    position: relative;
+    background-size: 24px;
+    background-repeat: no-repeat;
+    background-position: left 10px top 50%;
+    padding: 0 0 0 44px;
+    text-align: left;
+    box-sizing: border-box;
+    border: 1px solid #dadce0;
+    border-radius: 6px;
+    height: 36px;
+    font-size: 14px;
+    margin-top: 6px;
+    margin-bottom: 20px;
+    width: 100%
+}
+textarea {
+    position: relative;
+    text-align: left;
+    box-sizing: border-box;
+    border: 1px solid #dadce0;
+    border-radius: 6px;
+    min-height: 72px;
+    font-size: 14px;
+    margin-top: 6px;
+    padding: 5px 10px;
+    width: 100%;
+    resize: none;
+    overflow: hidden
+}
+button {
+    border: 1px solid #dadce0;
+    background-color: #fff;
+    color: #1a73e8;
+    align-items: center;
+    justify-content: center;
+    height: 46px;
+    width: auto;
+    align-self: center;
+    padding: 0 24px;
+    border-radius: 24px;
+    font-weight: 500;
+    font-size: .875rem;
+    text-decoration: none;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    font-family: Roboto,Manrope,Arial,sans-serif
+}
